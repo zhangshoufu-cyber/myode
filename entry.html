@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山河赴远｜版本选择</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      min-height:100vh;
+      font-family:"Microsoft YaHei",sans-serif;
+      background:linear-gradient(180deg,#eaf4ff 0%,#ffffff 55%,#eef7f5 100%);
+      color:#17324a;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px 16px;
+    }
+    .card{
+      width:min(760px,100%);
+      background:rgba(255,255,255,0.9);
+      border:1px solid rgba(23,50,74,0.08);
+      border-radius:22px;
+      box-shadow:0 14px 48px rgba(23,50,74,0.10);
+      padding:28px 20px;
+    }
+    h1{font-size:clamp(28px,5vw,42px);text-align:center;letter-spacing:1px;margin-bottom:10px}
+    .sub{font-size:15px;line-height:1.85;text-align:center;color:#456276;max-width:620px;margin:0 auto 26px}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    .option{
+      display:block;
+      text-decoration:none;
+      border-radius:18px;
+      padding:20px 18px;
+      border:1px solid rgba(23,50,74,0.10);
+      background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+      transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+      color:inherit;
+    }
+    .option:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(23,50,74,0.10);border-color:rgba(23,50,74,0.18)}
+    .label{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;background:#eaf3ff;color:#2a5d8f;margin-bottom:10px}
+    .label.reco{background:#eaf7f1;color:#2e7d5b}
+    .title{font-size:24px;font-weight:700;margin-bottom:8px}
+    .desc{font-size:14px;line-height:1.8;color:#4c677c}
+    .cta{margin-top:14px;font-size:15px;font-weight:700;color:#1c4f7c}
+    .footer{margin-top:20px;text-align:center;font-size:12px;color:#6f8798;line-height:1.7}
+    @media (min-width:760px){.grid{grid-template-columns:1fr 1fr}.card{padding:34px 28px}}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>山河赴远</h1>
+    <p class="sub">从旅行社报表，看后疫情时代国人的出行选择。为方便不同设备阅读，我们准备了手机版与电脑版两个入口，推荐在微信内优先打开手机版。</p>
+    <section class="grid">
+      <a class="option" href="./mobile.html">
+        <span class="label reco">推荐</span>
+        <div class="title">手机端阅读</div>
+        <div class="desc">适合微信内打开，采用竖屏封面与手机排版，阅读体验更稳定。</div>
+        <div class="cta">点击进入手机版 →</div>
+      </a>
+      <a class="option" href="./index.html">
+        <span class="label">原版</span>
+        <div class="title">电脑端阅读</div>
+        <div class="desc">保留原始宽屏视觉设计，适合电脑浏览，也可在平板或横屏设备查看。</div>
+        <div class="cta">点击进入电脑版 →</div>
+      </a>
+    </section>
+    <p class="footer">如果你是通过公众号进入，建议将“阅读原文”链接设置为本页面地址：<br>https://zhangshoufu-cyber.github.io/myode/entry.html</p>
+  </main>
+</body>
+</html>
